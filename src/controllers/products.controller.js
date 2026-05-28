@@ -1,7 +1,5 @@
-// src/controllers/products.controller.js
 import { getAllProducts, getProductById, createProduct, deleteProductById } from '../services/products.service.js';
 
-// GET /api/products
 export const getProducts = async (req, res) => {
   try {
     const products = await getAllProducts();
@@ -11,7 +9,6 @@ export const getProducts = async (req, res) => {
   }
 };
 
-// GET /api/products/:id
 export const getProduct = async (req, res) => {
   try {
     const { id } = req.params;
@@ -25,7 +22,6 @@ export const getProduct = async (req, res) => {
   }
 };
 
-// POST /api/products/create
 export const postProduct = async (req, res) => {
   try {
     const { title, price, category, description, image } = req.body;

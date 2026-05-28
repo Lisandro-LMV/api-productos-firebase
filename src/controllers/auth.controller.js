@@ -1,10 +1,9 @@
-// src/controllers/auth.controller.js
 import jwt from 'jsonwebtoken';
 
 export const login = (req, res) => {
   const { email, password } = req.body;
 
-  // Usuario de prueba (hardcodeado)
+  
   if (email !== 'admin@admin.com' || password !== '123456') {
     return res.status(401).json({ message: 'Credenciales inválidas' });
   }

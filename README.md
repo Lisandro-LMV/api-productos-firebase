@@ -38,7 +38,6 @@ npm start
 
 Se puede probar la API usando Postman u otra herramienta similar.  
 - Importar los endpoints en Postman.  
-- Enviar solicitudes HTTP a `http://localhost:3000` según los endpoints definidos
 
 ## Autor
 
